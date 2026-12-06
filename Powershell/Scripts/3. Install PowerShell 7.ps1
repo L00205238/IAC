@@ -1,0 +1,1 @@
+C:\PowerShell\Install-PowerShell.ps1 
